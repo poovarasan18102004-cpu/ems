@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    //spread:
+    const fruits=["apple","fig","guava"];
+    const specialfruits=[...fruits,"strawberry"];
+    
+    const rameshobj={id:1001,name:'ramesh'}
+    const cloneramesh={...rameshobj};
+
+    //rest
+    function test(a,b,...c){
+ console.log(c)// [3,4,5] }
+    }
+    test(1,2,3,4,5)
+    //object destructing
+    const user={
+        name:"ramesh",
+        age:25,
+        city:"salem"
+    };
+    let label="age";
+    const{name,age}=user
+    //Handson
+    const snacks = ['Chips', 'Pretzels', 'Fruit']; 
+    const myNewSnacks =[...snacks,'mango','apple','cat'];
+    
+    function trackScores(first, second, ...everyoneElse) { 
+ console.log(everyoneElse);
+} 
+ 
+trackScores('Alice', 'Bob', 'Charlie', 'Dave', 'Eve'); 
+// merge
+const groupA = [101, 102]; 
+const groupB = [201, 202]; 
+  const groupC=[...groupA,...groupB];
+  console.log(groupC);
+  
+function flipCoin() {
+  return new Promise((resolve, reject) => {
+    const r = Math.random(); // 0 <= r < 1
+    if (r > 0.5) {
+      resolve("Heads!");
+    } else {
+      reject("Tails... you lose.");
+    }
+  });
+}   
+flipCoin()
+  .then(result => console.log(result))
+  .catch(error => console.log(error));
+  
+  class Pet { 
+   constructor(name,age){
+    this.name=name;
+    this.age=age;
+   } 
+   greet(){
+    console.log(`hi ${this.name} and your age is ${this.age} `);
+   }
+  // greet()... 
+} 
+ 
+const myDog = new Pet("Buddy", "Dog"); 
+myDog.greet();
+
+ function square(n){
+    return n*n;
+ }
+ const ansr=square(3);
+ console.log(ansr);
+
+const car = { 
+  brand: "Tesla", 
+  introduce: function() { 
+    // Fix the line below: 
+    return "This car is a " + this.brand;  
+  } 
+}; 
+ 
+console.log(car.introduce())
+class Counter { 
+  count = 0; 
+ 
+  // Your code here:  
+  increment = () =>{
+   this.count++;
+    
+  } 
+} 
+ 
+const myCounter = new Counter(); 
+myCounter.increment(); 
+
+console.log(myCounter.count); // Should be 1 
+
+let a = "Cold"; 
+let b = "Hot"; 
+ 
+[a, b] = [b,a];
+ 
+console.log(a); // Should be "Hot" 
+console.log(b); // Should be "Cold" 
+
+ 
+
+const user1 = {
+  name1: "Alex", 
+  age: 25, 
+  location: { 
+    city: "New York", 
+    country: "USA" 
+  } 
+};
+
+// Destructuring:
+const { name1, location: { city } } = user;
+
+console.log(name, city); 
+ 
+
+ 
+
+    
+</script>
+</html>
